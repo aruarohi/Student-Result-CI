@@ -13,6 +13,7 @@ def calculate_result(marks):
         status = "Fail"
     else:
         status = "Pass"
+        # Updated application code
 
     return {
         "total": total,
